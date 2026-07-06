@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "Wakulima tool farm.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/Wakulima tool farm.html" }
+  ]
+}
